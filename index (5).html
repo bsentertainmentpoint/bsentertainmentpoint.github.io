@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="google-site-verification" content="Nsp_CCK3EgJ4SnEuSm73CadAO-qEEUs-bHTNHCKRm24"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#08090d"/>
+<meta name="color-scheme" content="dark"/>
+<meta name="description" content="BS Entertainment Point — home of Moochh-Man: The Silent Storm, original comics, fiction and audio stories by Bhawani Shankar."/>
+<meta property="og:title" content="BS Entertainment Point | Moochh-Man: The Silent Storm"/>
+<meta property="og:description" content="Meet Moochh-Man: The Silent Storm, an original character created by Bhawani Shankar under BS Entertainment Point. Explore active stories and enquire about brand collaborations."/>
+<meta property="og:image" content="https://bsentertainmentpoint.github.io/moochh-man.png"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://bsentertainmentpoint.github.io/"/>
+<meta property="og:site_name" content="BS Entertainment Point"/>
+<title>BS Entertainment Point | Moochh-Man: The Silent Storm</title>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="apple-touch-icon" href="favicon.png"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "BS Entertainment Point",
+  "url": "https://bsentertainmentpoint.github.io/"
+}
+</script>
+<style>
+:root{
+  --bg:#08090d;--panel:#11131a;--panel2:#171923;
+  --gold:#e9bd63;--gold2:#ffe6a5;--text:#f6f3ec;
+  --muted:#b6b4bc;--line:rgba(233,189,99,.25);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{
+  margin:0;
+  background:radial-gradient(ellipse at 80% -10%,#39231e 0,transparent 35%),
+             radial-gradient(ellipse at 0% 30%,#1c1a2a 0,transparent 32%),var(--bg);
+  color:var(--text);
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  line-height:1.6;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1120px,92%);margin:auto}
+
+/* Header & Nav */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(8,9,13,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{min-height:74px;display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
+.monogram{width:44px;height:44px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold2);font-family:Georgia,serif;font-size:20px;flex-shrink:0;box-shadow:inset 0 0 18px #e9bd6317}
+.brandname{display:block;font-weight:850;letter-spacing:.07em;font-size:12px;line-height:1.2}
+.brandtag{display:block;font-size:9px;color:var(--gold);letter-spacing:.17em;margin-top:3px}
+.lang,.menubtn{border:1px solid var(--line);border-radius:999px;padding:9px 13px;background:#14151b;color:var(--gold2);cursor:pointer;font-weight:700;font-size:12px;min-height:40px}
+.menubtn{background:var(--gold);color:#181108;border:0}
+.menu{display:none;padding:0 0 15px;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.menu.open{display:grid}
+.menu a{padding:10px 12px;background:#151720;border:1px solid #ffffff12;border-radius:10px;font-size:13px;color:#eee;text-align:center}
+
+/* Hero */
+.hero{padding:54px 0 36px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold);letter-spacing:.18em;font-size:11px;font-weight:800;text-transform:uppercase}
+.eyebrow:before{content:"";height:1px;width:24px;background:var(--gold)}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(38px,8vw,72px);line-height:1.04;letter-spacing:-.03em;margin:16px 0}
+h1 span{color:var(--gold2)}
+.lead{color:#d2ced0;max-width:650px;font-size:16px;margin:0}
+.moochh-slogan{margin:14px 0 0;color:var(--gold2);font-family:Georgia,serif;font-size:clamp(20px,4vw,28px);font-weight:800}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 16px}
+.hero-credit{font-size:12px;color:var(--muted);max-width:560px;margin:0 0 24px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 18px;font-weight:800;font-size:13px;border:1px solid var(--line);transition:.2s;min-height:44px;cursor:pointer}
+.btn.primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#21170a;border:0}
+.btn.secondary{background:#15161d;color:var(--text)}
+.btn:hover{transform:translateY(-2px)}
+
+.hero-art{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:22px;min-height:220px;padding:28px 22px;background:linear-gradient(115deg,#19151b,#291a20 48%,#151822);box-shadow:0 20px 60px #0005;isolation:isolate}
+.art-ring{position:absolute;z-index:0;right:5%;top:50%;transform:translateY(-50%);width:clamp(145px,40vw,210px);height:clamp(145px,40vw,210px);border:1px solid #e9bd6399;border-radius:50%;overflow:hidden;background:#17151a}
+.art-ring img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-art strong{position:relative;z-index:2;display:block;font-family:Georgia,serif;font-size:clamp(22px,5.5vw,38px);max-width:74%;line-height:1.12;text-shadow:0 2px 12px #08090dee}
+.hero-art small{position:relative;z-index:2;display:block;max-width:78%;margin-top:12px;color:#f4dfad;letter-spacing:.11em;text-transform:uppercase;font-size:clamp(9px,2.4vw,11px);text-shadow:0 1px 6px #000}
+
+/* Sections */
+section{padding:38px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:20px;flex-wrap:wrap}
+.kicker{color:var(--gold);font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+.section-head h2{font-family:Georgia,serif;font-size:clamp(26px,5vw,40px);line-height:1.12;margin:6px 0 0}
+.section-head p{color:var(--muted);font-size:13px;max-width:420px;margin:0}
+
+/* Moochh-Man Feature */
+.moochh-creator-credit{display:flex;flex-direction:column;gap:4px;margin:0 0 18px;padding:16px 18px;border:1px solid #d4af3755;border-radius:14px;background:linear-gradient(110deg,#17140c,#0b0b10)}
+.moochh-creator-credit strong{color:#f5d061;font-size:15px}
+.moochh-creator-credit span{font-size:12px;color:var(--muted)}
+.moochh-feature{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:20px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,#171923,#211920);box-shadow:0 16px 42px #0004}
+.moochh-poster{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;background:#08090d;border-radius:13px}
+.moochh-copy{padding:6px}
+.moochh-label{display:inline-block;color:var(--gold);font-size:10px;font-weight:900;letter-spacing:.2em}
+.moochh-copy h3{font-family:Georgia,serif;font-size:clamp(24px,4vw,36px);line-height:1.15;margin:10px 0}
+.moochh-copy p{color:var(--muted);font-size:14px;margin:0 0 16px}
+
+/* Cards & Covers */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.card{background:linear-gradient(145deg,#171923,#101117);border:1px solid #ffffff14;border-radius:17px;overflow:hidden;min-width:0;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(233,189,99,.45)}
+.cover-wrap{position:relative;aspect-ratio:3/4;width:100%;overflow:hidden;background:radial-gradient(circle at 50% 28%,#e9bd6338,transparent 36%),linear-gradient(145deg,#171923,#3b2029 55%,#08090d);display:flex;align-items:center;justify-content:center}
+.cover-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:2}
+.cover-fallback-text{position:relative;z-index:1;padding:16px;text-align:center;color:var(--gold2);font-family:Georgia,serif;font-size:clamp(15px,3vw,22px);font-weight:800;line-height:1.25}
+.card-body{padding:14px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:15px;margin:4px 0 6px;line-height:1.3}
+.card-body p{font-size:12px;color:var(--muted);margin:0 0 14px;flex:1}
+.project-type{font-size:10px;letter-spacing:1.2px;font-weight:800;color:#e4c36e;text-transform:uppercase}
+.project-link{font-size:12px;font-weight:800;color:#f5d061;padding-top:4px;display:inline-block}
+.actions .btn{font-size:11px;padding:9px 14px;width:100%}
+.universe-note{font-size:12px;color:var(--muted);margin-top:18px}
+
+/* Wide Cards & YouTube Entry Embeds */
+.wide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.wide-card{padding:18px;background:linear-gradient(130deg,#171923,#211920);border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;gap:8px}
+.wide-card h3{font-family:Georgia,serif;font-size:21px;margin:0}
+.wide-card p{color:var(--muted);font-size:13px;margin:0 0 8px;flex:1}
+.yt-embed-stack{display:grid;gap:12px;margin:8px 0 12px}
+.yt-embed-frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#08090d}
+.yt-embed-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.collab-card{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px;margin:0 0 16px;border:1px solid #d4af3766;border-radius:18px;background:linear-gradient(125deg,#1c170b,#0d0d12 70%)}
+.collab-card h3{margin:6px 0;font-size:clamp(20px,3vw,26px);font-family:Georgia,serif}
+.collab-card p{margin:4px 0;color:var(--muted);font-size:13px}
+.collab-actions{display:flex;flex-direction:column;gap:9px;min-width:190px}
+.social{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.social a{padding:8px 14px;border:1px solid #ffffff20;border-radius:999px;font-size:12px;min-height:40px;display:inline-flex;align-items:center}
+
+/* Footer */
+.disclaimer-mini{border-top:1px solid var(--line);padding:18px 0 6px;color:var(--muted);font-size:12px}
+.disclaimer-mini strong{color:var(--gold2)}
+.legal-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.legal-links a{background:#12141b;border:1px solid #ffffff12;border-radius:10px;padding:11px;font-size:12px;text-align:center}
+.footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:12px;text-align:center}
+
+@media(min-width:720px){
+  .hero{padding-top:78px}
+  .grid.projects-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .menu{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .hero-art{min-height:260px;padding:36px}
+  .legal-links{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:680px){
+  .moochh-feature{grid-template-columns:1fr;padding:12px}
+  .wide-grid{grid-template-columns:1fr}
+  .collab-card{flex-direction:column;align-items:stretch}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="nav">
+      <a class="brand" href="#home" aria-label="BS Entertainment Point home">
+        <span class="monogram">BS</span>
+        <span>
+          <span class="brandname">BS ENTERTAINMENT POINT</span>
+          <span class="brandtag" data-i18n="brandtag">CREATIVE UNIVERSE</span>
+        </span>
+      </a>
+      <button class="lang" id="langBtn" aria-label="Change language">हिन्दी</button>
+      <button class="menubtn" id="menuBtn" aria-expanded="false">☰ <span data-i18n="menu">MENU</span></button>
+    </div>
+    <nav class="menu" id="menu">
+      <a href="#home" data-i18n="navhome">Home</a>
+      <a href="#moochh-man">Moochh-Man</a>
+      <a href="#comics">Comics &amp; Reads</a>
+      <a href="#universe">Explore Projects</a>
+      <a href="#contact" data-i18n="navcontact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow" data-i18n="eyebrow">Independent creator • Rajasthan, India</div>
+      <h1 data-i18n-html="heroTitle">Meet <span>Moochh-Man.</span><br/>The Silent Storm.</h1>
+      <p class="lead" data-i18n="heroLead">The official brand ambassador of BS Entertainment Point — bringing desi humour, superhero action, mystery and heart to every story.</p>
+      <p class="moochh-slogan">“Mooch Meri Shan Hai!”</p>
+      <div class="hero-actions">
+        <a class="btn primary" data-i18n="explore" href="https://www.facebook.com/BsEntertainmentPointOfficial" target="_blank" rel="noopener noreferrer">✦ Explore Moochh-Man</a>
+        <a class="btn secondary" href="#contact">🤝 Brand Collaborations</a>
+      </div>
+      <p class="hero-credit">Moochh-Man — an original fictional character created by Bhawani Shankar under BS Entertainment Point.</p>
+      <div class="hero-art">
+        <strong data-i18n-html="heroArt">Desi style.<br/>Golden attitude.<br/><span style="color:#ffe6a5">Moochh-Man.</span></strong>
+        <small data-i18n="heroArtSub">The Silent Storm · BS Entertainment Point</small>
+        <span class="art-ring">
+          <img src="https://drive.google.com/thumbnail?id=19_DI2onnIC_W8Wi7W6SY2dhMPjUYJAq9&amp;sz=w800" alt="Bhawani Shankar" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"/>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOOCHH-MAN -->
+  <section id="moochh-man">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Official Brand Ambassador</div>
+          <h2>Moochh-Man: The Silent Storm</h2>
+        </div>
+        <p>Desi humour, action, mystery and a little heart — from BS Entertainment Point.</p>
+      </div>
+
+      <div class="moochh-creator-credit">
+        <strong>Moochh-Man — Created by Bhawani Shankar</strong>
+        <span>An original fictional character born from human imagination · A BS Entertainment Point original.</span>
+        <span>Character collaborations, promotions and commercial enquiries are welcome by prior written agreement.</span>
+      </div>
+
+      <div class="moochh-feature">
+        <img class="moochh-poster" src="moochh-man.png" alt="Moochh-Man: The Silent Storm" loading="lazy"/>
+        <div class="moochh-copy">
+          <span class="moochh-label">THE SILENT STORM</span>
+          <h3>Moochh meri shaan hai... par insaaniyat meri pehchaan hai!</h3>
+          <p>Meet the hero who brings desi attitude, comedy, action and unexpected twists. Explore the character and follow the next adventures.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://www.facebook.com/BsEntertainmentPointOfficial" target="_blank" rel="noopener noreferrer">Explore Moochh-Man</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMICS & MINI-STORIES -->
+  <section id="comics">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">More From The Creator</div>
+          <h2>Comics &amp; Mini-Stories</h2>
+        </div>
+        <p>Explore two more reads from the creative universe.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="cover-wrap">
+            <span class="cover-fallback-text">English Werewolf Fantasy</span>
+            <img src="werewolf-cover.png" alt="English Werewolf Fantasy" loading="lazy" onerror="this.style.display='none'"/>
+          </div>
+          <div class="card-body">
+            <h3>English Werewolf Fantasy</h3>
+            <p>An English-language fantasy read for fans of werewolves, romance and suspense.</p>
+            <div class="actions">
+              <a class="btn primary" href="http://wbnv.in/a/98kFkgh" target="_blank" rel="noopener noreferrer">Read the Book</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="cover-wrap">
+            <span class="cover-fallback-text">Romantic Comic — PDF Edition</span>
+            <img src="romantic-comic.png" alt="Romantic Comic — PDF Edition" loading="lazy" onerror="this.style.display='none'"/>
+          </div>
+          <div class="card-body">
+            <h3>Romantic Comic — PDF Edition</h3>
+            <p>Open the romantic comic in PDF format.</p>
+            <div class="actions">
+              <a class="btn primary" href="https://drive.google.com/file/d/1kOQeXqlyltFFGPTdnajWwl3LFr1wmrXU/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Read Romantic Comic PDF</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPLORE PROJECTS -->
+  <section id="universe">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Beyond The Moustache</div>
+          <h2>Explore Active Projects</h2>
+        </div>
+        <p>Audio series, webnovels and Hindi stories across leading platforms.</p>
+      </div>
+
+      <div class="grid projects-grid">
+        <article class="card">
+          <div class="cover-wrap">
+            <span class="cover-fallback-text">Jal — Vyuh Ka Yoddha</span>
+            <img src="jal-vyuh.jpg" alt="Jal — Vyuh Ka Yoddha" loading="lazy" onerror="this.style.display='none'"/>
+          </div>
+          <div class="card-body">
+            <span class="project-type">POCKET FM · AUDIO SERIES</span>
+            <h3>Jal — Vyuh Ka Yoddha</h3>
+            <p>A Hindi action-fantasy audio series.</p>
+            <a class="project-link" href="https://listen.pocketfm.com/2IE7/n8xkf1w8" target="_blank" rel="noopener noreferrer">Listen on Pocket FM ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="cover-wrap">
+            <span class="cover-fallback-text">The Chaos Tamer’s Rebirth</span>
+            <img src="chaos-tamer.png" alt="The Chaos Tamer’s Rebirth" loading="lazy" onerror="this.style.display='none'"/>
+          </div>
+          <div class="card-body">
+            <span class="project-type">WEBNOVEL · FANTASY</span>
+            <h3>The Chaos Tamer’s Rebirth: Taming Beasts &amp; Stealing Hearts</h3>
+            <p>Fantasy, beasts and an unexpected journey.</p>
+            <a class="project-link" href="http://wbnv.in/a/0akFGMS" target="_blank" rel="noopener noreferrer">Read on Webnovel ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="cover-wrap">
+            <span class="cover-fallback-text">Chronicles of the Sovereign Cartographer</span>
+            <img src="Sovereign_Cartographer.jpg" alt="Chronicles of the Sovereign Cartographer" loading="lazy" onerror="this.style.display='none'"/>
+          </div>
+          <div class="card-body">
+            <span class="project-type">WEBNOVEL · FANTASY</span>
+            <h3>Chronicles of the Sovereign Cartographer: Mapping Reality</h3>
+            <p>A journey through maps, mysteries and reality.</p>
+            <a class="project-link" href="http://wbnv.in/a/46kFJSk" target="_blank" rel="noopener noreferrer">Read on Webnovel ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="cover-wrap">
+            <span class="cover-fallback-text">The Billionaire’s Trash</span>
+            <img src="billionaire-trash.png" alt="The Billionaire’s Trash" loading="lazy" onerror="this.style.display='none'"/>
+          </div>
+          <div class="card-body">
+            <span class="project-type">WEBNOVEL · SYSTEM FANTASY</span>
+            <h3>The Billionaire’s Trash: My Supreme Karma System</h3>
+            <p>A comeback story powered by a mysterious system.</p>
+            <a class="project-link" href="http://wbnv.in/a/f1kFGwv" target="_blank" rel="noopener noreferrer">Read on Webnovel ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="cover-wrap">
+            <span class="cover-fallback-text">Adhoori Chai, Puri Baatein</span>
+            <img src="adhoori-chai.png" alt="Adhoori Chai, Puri Baatein" loading="lazy" onerror="this.style.display='none'"/>
+          </div>
+          <div class="card-body">
+            <span class="project-type">PRATILIPI · HINDI STORY</span>
+            <h3>Adhoori Chai, Puri Baatein</h3>
+            <p>Rishton, ehsaason aur adhoori baaton ki kahani.</p>
+            <a class="project-link" href="https://pratilipi.app.link/ab6mER9TD8b" target="_blank" rel="noopener noreferrer">Read on Pratilipi ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="cover-wrap">
+            <span class="cover-fallback-text">Adhuri Mulaqaat</span>
+            <img src="adhuri-mulaqaat.png" alt="Adhuri Mulaqaat" loading="lazy" onerror="this.style.display='none'"/>
+          </div>
+          <div class="card-body">
+            <span class="project-type">SPOTIFY · AUDIO</span>
+            <h3>Adhuri Mulaqaat &amp; Active Audio Shows</h3>
+            <p>Explore audio storytelling from the studio.</p>
+            <a class="project-link" href="https://open.spotify.com/show/4dy4fHV4y5Iiesq8i7y57z" target="_blank" rel="noopener noreferrer">Listen on Spotify ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="universe-note">Moochh-Man remains our flagship character. These projects are part of the wider BS Entertainment Point universe.</p>
+    </div>
+  </section>
+
+  <!-- WATCH & LISTEN -->
+  <section id="watch">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Watch &amp; Listen</div>
+          <h2>Videos &amp; Audio Platforms</h2>
+        </div>
+        <p>Follow Moochh-Man reels, promos, audio dramas and creator updates.</p>
+      </div>
+
+      <div class="wide-grid">
+        <div class="wide-card">
+          <h3>▶ YouTube</h3>
+          <p>Watch Moochh-Man entry clips, reels, promos and new videos.</p>
+          <div class="yt-embed-stack">
+            <div class="yt-embed-frame">
+              <iframe src="https://www.youtube.com/embed/GbUBgVq8KJY" title="Moochh-Man Entry Clip 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="yt-embed-frame">
+              <iframe src="https://www.youtube.com/embed/U8vz2VpcCHg" title="Moochh-Man Entry Clip 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+          </div>
+          <a class="btn primary" href="https://www.youtube.com/@BsEntertainmentPoint" target="_blank" rel="noopener noreferrer">Open YouTube</a>
+        </div>
+        <div class="wide-card">
+          <h3>🎧 Spotify Show</h3>
+          <p>Listen to Adhuri Mulaqaat and audio stories from BS Entertainment Point.</p>
+          <a class="btn secondary" href="https://open.spotify.com/show/4dy4fHV4y5Iiesq8i7y57z" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-i18n="sayHello">Say Hello</div>
+          <h2>Contact &amp; Collaborations</h2>
+        </div>
+      </div>
+
+      <div class="collab-card">
+        <div>
+          <span class="project-type">BRAND &amp; CREATOR COLLABORATIONS</span>
+          <h3>Partner with Moochh-Man</h3>
+          <p>For character promotions, brand tie-ups, storytelling collaborations and commercial enquiries.</p>
+        </div>
+        <div class="collab-actions">
+          <a class="btn primary" href="https://www.facebook.com/BsEntertainmentPointOfficial" target="_blank" rel="noopener noreferrer">Message on Facebook</a>
+        </div>
+      </div>
+
+      <div class="wide-card">
+        <p><strong>BS Entertainment Point</strong><br/>Bhawani Shankar<br/>Ward No. 09, Kesrisinghpur, Sri Ganganagar, Rajasthan, India</p>
+        <div class="social">
+          <a href="https://www.facebook.com/BsEntertainmentPointOfficial" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.youtube.com/@BsEntertainmentPoint" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://open.spotify.com/show/4dy4fHV4y5Iiesq8i7y57z" target="_blank" rel="noopener noreferrer">Spotify</a>
+        </div>
+      </div>
+
+      <div class="disclaimer-mini">
+        <strong>Content Note:</strong>
+        <p>All characters, including Moochh-Man: The Silent Storm, and stories published under BS Entertainment Point are original creative works by Bhawani Shankar.</p>
+      </div>
+
+      <div class="legal-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="refund.html">Refund Policy</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    © 2026 BS Entertainment Point · Created by Bhawani Shankar. All rights reserved.
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const menu = document.getElementById('menu');
+menuBtn.addEventListener('click', () => {
+  const open = menu.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', open);
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  menu.classList.remove('open');
+  menuBtn.setAttribute('aria-expanded', 'false');
+}));
+
+const langBtn = document.getElementById('langBtn');
+let hi = false;
+const t = {
+  en: {
+    brandtag: 'CREATIVE UNIVERSE',
+    menu: 'MENU',
+    navhome: 'Home',
+    navcontact: 'Contact',
+    eyebrow: 'Independent creator • Rajasthan, India',
+    heroTitle: 'Meet <span>Moochh-Man.</span><br/>The Silent Storm.',
+    heroLead: 'The official brand ambassador of BS Entertainment Point — bringing desi humour, superhero action, mystery and heart to every story.',
+    explore: '✦ Explore Moochh-Man',
+    heroArt: 'Desi style.<br/>Golden attitude.<br/><span style="color:#ffe6a5">Moochh-Man.</span>',
+    heroArtSub: 'The Silent Storm · BS Entertainment Point',
+    sayHello: 'Say Hello'
+  },
+  hi: {
+    brandtag: 'क्रिएटिव यूनिवर्स',
+    menu: 'मेनू',
+    navhome: 'होम',
+    navcontact: 'संपर्क',
+    eyebrow: 'इंडिपेंडेंट क्रिएटर • राजस्थान, भारत',
+    heroTitle: 'मिलिए <span>मूंछ-मैन</span> से।<br/>द साइलेंट स्टॉर्म।',
+    heroLead: 'BS Entertainment Point के आधिकारिक ब्रांड एंबेसडर — हर कहानी में देसी कॉमेडी, एक्शन, रहस्य और दिल को छू लेने वाले पल।',
+    explore: '✦ मूंछ-मैन देखें',
+    heroArt: 'देसी अंदाज़।<br/>सुनहरा तेवर।<br/><span style="color:#ffe6a5">मूंछ-मैन।</span>',
+    heroArtSub: 'द साइलेंट स्टॉर्म · BS Entertainment Point',
+    sayHello: 'संपर्क करें'
+  }
+};
+langBtn.addEventListener('click', () => {
+  hi = !hi;
+  const d = hi ? t.hi : t.en;
+  langBtn.textContent = hi ? 'EN' : 'हिन्दी';
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const k = el.getAttribute('data-i18n');
+    if (d[k]) el.textContent = d[k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const k = el.getAttribute('data-i18n-html');
+    if (d[k]) el.innerHTML = d[k];
+  });
+});
+</script>
+</body>
+</html>
